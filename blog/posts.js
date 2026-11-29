@@ -1,5 +1,6 @@
 /* Newest first. To add a post: copy a line, change it, and put it at the top. */
 const POSTS=[
+{"d": "2026-11-29", "t": "নিভৃত গুপ্তধন", "u": "archive/2026-11-29-nibhrito-guptodhon.html", "x": "যান্ত্রিক স্মৃতির তথ্যভাণ্ডারে সঞ্চিত আমার ব্যক্তিগত নথিপত্রের লেখালেখির ভিড়ে, ইচ্ছেলেখা যেন এক নিভৃত স্বপ্নের আখ্যান…", "c": ["কবিতা"]},
 {"d": "2023-02-24", "t": "The three circles of our everyday life", "u": "archive/2023-02-24-450.html", "x": "The first thing I really believe in is a circle of control. You may not be able to control what governments are doing or what certain people in the wo", "c": ["প্রবন্ধ-ইংরেজি"]},
 {"d": "2023-02-12", "t": "Love Letter at fall-in-love day", "u": "archive/2023-02-12-441.html", "x": "My dearest Better Half, On this very special day, I want to celebrate the most romantic occasions with you. Today marks our fall-in-love day since 201", "c": ["চিঠি"]},
 {"d": "2023-02-12", "t": "Quantum Mechanics in a simple story!", "u": "archive/2023-02-12-413.html", "x": "Classical physics can accurately explain many phenomena around us. It is possible to predict exactly where a ball will go after being hit by the bat t", "c": ["প্রবন্ধ-ইংরেজি"]},
