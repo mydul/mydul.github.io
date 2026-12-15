@@ -6,7 +6,7 @@
 <p class="lead">I plan and steer R&amp;D projects for magnetic sensors at Magnetic Sense GmbH in Stuttgart. M.Sc. in Nanosciences, cleanroom roots, two projects that led to a patent.</p>
 <div class="float"><div><b>Open to a conversation?</b><span class="meta">Project management, R&amp;D and sensor product roles.</span></div><div><a class="btn" href="card/">Say hello</a></div></div>
 </div></div>
-<div class="strip">
+<div class="strip marquee">
     <small>Worked &amp; studied at:</small>
     <span>
         <img src="assets/img/magnetic-sense.png" alt="">
@@ -25,7 +25,7 @@
         ITS Industriebedarf GmbH
     </span>
 </div>
-<div class="strip">
+<div class="strip marquee">
     <small>Volunteered &amp; engaged with:</small>
     <span>
         <img src="assets/img/amnesty-international.png" alt="">
@@ -121,4 +121,34 @@ html[data-theme=dark] .bring .stt{background:var(--card)}
 
 
 <section class="sec"><div class="in band"><div><h2>Let's build something together</h2><p style="font-size:1.1rem">Got a project, a question or an opportunity? I'd love to hear from you.</p></div><div><a class="btn dark" href="mailto:islam@mydul.me">Email me</a><a class="btn ghost" href="https://www.linkedin.com/in/mydul/">LinkedIn</a></div></div></section>
-<script src="assets/js/site.js"></script></body></html>
+<script src="assets/js/site.js"></script>
+
+<style>
+.strip{flex-wrap:nowrap;justify-content:flex-start;gap:0;overflow:hidden}
+.strip>small{flex:none;margin-right:28px;text-align:right}
+.strip .mqv{flex:1;min-width:0;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+.strip .mqt{display:flex;width:max-content;animation:mqs var(--mqd,30s) linear infinite}
+.strip .mqv:hover .mqt{animation-play-state:paused}
+.strip .mqt>span{flex:none;margin-right:48px;white-space:nowrap!important}
+@keyframes mqs{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media(max-width:560px){.strip{flex-wrap:wrap}.strip>small{flex-basis:100%;margin:0 0 10px;text-align:center}.strip .mqv{flex-basis:100%}}
+@media(prefers-reduced-motion:reduce){.strip .mqt{animation:none}.strip .mqv{overflow-x:auto}}
+</style>
+<script>
+var STR=[].slice.call(document.querySelectorAll('.strip'));
+STR.forEach(function(s){
+  var items=[].slice.call(s.children).filter(function(e){return e.tagName==='SPAN'});
+  if(!items.length)return;
+  var v=document.createElement('div');v.className='mqv';
+  var t=document.createElement('div');t.className='mqt';
+  items.forEach(function(e){t.appendChild(e)});
+  items.forEach(function(e){var c=e.cloneNode(true);c.setAttribute('aria-hidden','true');t.appendChild(c)});
+  v.appendChild(t);s.appendChild(v);
+  function speed(){var w=t.scrollWidth/2;t.style.setProperty('--mqd',Math.max(12,w/45)+'s')}
+  speed();window.addEventListener('load',speed);window.addEventListener('resize',speed);
+});
+function lab(){var m=0,L=STR.map(function(s){return s.querySelector('small')}).filter(Boolean);L.forEach(function(l){l.style.minWidth='0'});if(window.innerWidth>560){L.forEach(function(l){m=Math.max(m,l.getBoundingClientRect().width)});L.forEach(function(l){l.style.minWidth=Math.ceil(m)+'px'})}STR.forEach(function(s){var t=s.querySelector('.mqt');if(t)t.style.setProperty('--mqd',Math.max(12,t.scrollWidth/2/45)+'s')})}
+lab();window.addEventListener('load',lab);window.addEventListener('resize',lab);
+</script>
+
+</body></html>
