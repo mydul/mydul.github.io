@@ -25,7 +25,7 @@ html[data-theme=dark] .ab .tg span{background:#26253a;color:#eee}
 const APPS=[
  {name:'Hilal',url:'https://mydul.github.io/Hilal/',repo:'https://github.com/mydul/Hilal',text:'A web app I built and host myself where Moon Sighting explained. Open it in your browser, no install or sign-up needed.',tags:['চাঁদ দেখা','Moon Sighting','modern astronomy']},
  {name:'MyZakat',url:'https://mydul.github.io/MyZakat/',repo:'https://github.com/mydul/MyZakat',text:'A simple Zakat calculator that runs in your browser. Nothing you enter leaves your device.',tags:['যাকাত','Zakat','زكاة','Calculator']},
- {name:'AI Block',url:'https://www.mydul.me/AIMediaBlock/',repo:'https://github.com/mydul/AIMediaBlock',button:'Get extension ↗',text:'A free browser extension that blurs AI-labelled images and videos on YouTube, Facebook, TikTok and Instagram. For Chrome, Edge and Firefox.',tags:['AI Blocker','Browser extension','Privacy']}
+ {name:'AI Block',url:'https://www.mydul.me/AIMediaBlock/',repo:'https://github.com/mydul/AIMediaBlock',button:'Get extension ↗',text:'Free AI media blocker for Chrome, Edge, and Firefox.',tags:['AI Image Blocker','AI Video Blocker','Browser extension']}
 ];
 document.getElementById('apps').innerHTML=APPS.map(a=>`<article class=app>
  <div class=pv><div class=bar><i></i><i></i><i></i></div><iframe src="${a.url}" loading=lazy tabindex=-1 title="${a.name} preview" aria-hidden=true></iframe><a class=go href="${a.url}" target=_blank rel=noopener aria-label="Open ${a.name}"></a></div>
