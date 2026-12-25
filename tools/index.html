@@ -1,4 +1,4 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Tools — Mydul Islam</title><meta name="description" content="Web apps I built: Hilal and MyZakat."><link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>M</text></svg>"><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fraunces:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet"><link rel="stylesheet" href="../assets/css/site.css">
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Tools — Mydul Islam</title><meta name="description" content="Tools I built: Hilal, MyZakat and AI Block."><link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>M</text></svg>"><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fraunces:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet"><link rel="stylesheet" href="../assets/css/site.css">
 <style>
  .lead{max-width:none}
 .apps{display:grid;grid-template-columns:repeat(2,1fr);gap:28px;margin-top:36px}
@@ -17,19 +17,20 @@
 html[data-theme=dark] .ab .tg span{background:#26253a;color:#eee}
 @media(max-width:820px){.apps{grid-template-columns:1fr}.pv{height:240px}}
 </style></head><body data-root="../"><main class="wrap">
-<p class=kicker>Playground</p><h1>Web <em>apps</em></h1>
-<p class=lead>Two web apps that I built and host myself. Open them right in your browser—no installation or sign-up required. They’re completely free to use, with no cost to you.</p>
+<p class=kicker>Playground</p><h1>Web <em>apps</em> &amp; tools</h1>
+<p class=lead>Tools that I built myself. The web apps open right in your browser with no installation or sign-up. AI Block is a browser extension that you install once. All of them are completely free to use.</p>
 <div class=apps id=apps></div>
 <script>
-/* EDIT HERE: app address, GitHub repo, title, text and tags */
+/* EDIT HERE: app address, GitHub repo, title, text, tags and (optional) button text */
 const APPS=[
  {name:'Hilal',url:'https://mydul.github.io/Hilal/',repo:'https://github.com/mydul/Hilal',text:'A web app I built and host myself where Moon Sighting explained. Open it in your browser, no install or sign-up needed.',tags:['চাঁদ দেখা','Moon Sighting','modern astronomy']},
- {name:'MyZakat',url:'https://mydul.github.io/MyZakat/',repo:'https://github.com/mydul/MyZakat',text:'A simple Zakat calculator that runs in your browser. Nothing you enter leaves your device.',tags:['যাকাত','Zakat','زكاة','Calculator']}
+ {name:'MyZakat',url:'https://mydul.github.io/MyZakat/',repo:'https://github.com/mydul/MyZakat',text:'A simple Zakat calculator that runs in your browser. Nothing you enter leaves your device.',tags:['যাকাত','Zakat','زكاة','Calculator']},
+ {name:'AI Block',url:'https://www.mydul.me/AIMediaBlock/',repo:'https://github.com/mydul/AIMediaBlock',button:'Get extension ↗',text:'A free browser extension that blurs AI-labelled images and videos on YouTube, Facebook, TikTok and Instagram. For Chrome, Edge and Firefox.',tags:['AI Blocker','Browser extension','Privacy']}
 ];
 document.getElementById('apps').innerHTML=APPS.map(a=>`<article class=app>
  <div class=pv><div class=bar><i></i><i></i><i></i></div><iframe src="${a.url}" loading=lazy tabindex=-1 title="${a.name} preview" aria-hidden=true></iframe><a class=go href="${a.url}" target=_blank rel=noopener aria-label="Open ${a.name}"></a></div>
  <div class=ab><h3>${a.name}</h3><p>${a.text}</p><div class=tg>${a.tags.map(t=>`<span>${t}</span>`).join('')}</div>
- <div class=row><a class=btn href="${a.url}" target=_blank rel=noopener>Open app ↗</a></div></div></article>`).join('');
+ <div class=row><a class=btn href="${a.url}" target=_blank rel=noopener>${a.button||'Open app ↗'}</a></div></div></article>`).join('');
 function fit(){document.querySelectorAll('.pv').forEach(p=>{const f=p.querySelector('iframe');f.style.transform='scale('+(p.clientWidth/1200)+')'})}
 addEventListener('resize',fit);fit();
 </script>
